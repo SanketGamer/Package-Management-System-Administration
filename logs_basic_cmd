@@ -1,0 +1,6 @@
+
+  Log Files
+    • /var/log/syslog - general system log
+    • /var/log/auth.log - authentication and authorization log
+    • /var/log/kern.log - kernel log
+    • Application logs typically in: /var/log/application-name/
