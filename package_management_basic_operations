@@ -1,0 +1,22 @@
+
+Basic Operations
+    • apt update - refresh package repository list
+    • apt upgrade - upgrade all installed packages
+    • apt install package-name - install a package
+    • apt remove package-name - remove a package
+    • apt purge package-name - remove package including configuration files
+    • apt autoremove - remove unnecessary dependencies
+    
+Package Information
+    • apt search keyword - search for packages
+    • apt show package-name - display package details
+    • dpkg -l | grep package - list installed packages
+    • dpkg -L package-name - list files installed by a package
+DEB Package Installation
+    • dpkg -i package.deb - install local .deb file
+    • apt --fix-broken install - fix dependency issues after dpkg installation
+    
+Alternative Package Managers
+    • snap install package-name - install Snap package
+    • snap list - list installed Snap packages
+    • snap remove package-name - remove Snap package
